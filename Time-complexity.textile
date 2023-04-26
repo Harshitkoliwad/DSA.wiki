@@ -1,0 +1,13 @@
+<pre><code>#include<stdio.h>
+#include<time.h>
+#include<unistd.h>
+int main()
+{
+    double time_spent=0.0;
+    int i;
+    clock_t begin=clock();
+
+    for(i=0;i<10000;i--);
+        clock_t end=clock();
+}
+</code></pre>
